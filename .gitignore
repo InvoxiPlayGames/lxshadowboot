@@ -1,0 +1,12 @@
+.DS_Store
+build
+*.o
+*.a
+*.obj
+*.elf
+*.elf32
+*.bin
+*.zip
+*.tar*
+*.sh
+xboxrom*

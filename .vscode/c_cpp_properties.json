@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "name": "libxenon",
+            "includePath": [
+                "${DEVKITXENON}/xenon/include",
+                "${DEVKITXENON}/usr/include",
+                "${workspaceFolder}/**"
+            ],
+            "defines": [
+                "LIBXENON"
+            ],
+            "compilerPath": "${DEVKITXENON}/bin/xenon-gcc",
+            "cStandard": "c17",
+            "intelliSenseMode": "gcc-x64"
+        }
+    ],
+    "version": 4
+}
